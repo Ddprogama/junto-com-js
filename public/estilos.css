@@ -1,0 +1,69 @@
+/* estilos.css - Versão Simplificada com Bootstrap */
+
+body {
+    /* O Bootstrap já define uma fonte base, podemos customizar se quisermos */
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 840px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* O Bootstrap já tem classes para texto, então removemos a estilização do h1. */
+
+/* Podemos manter estilos específicos que não são cobertos pelo Bootstrap */
+.score {
+    font-weight: bold;
+}
+
+#game-container {
+    position: relative; /* Mantemos isso para posicionar a tela de Game Over */
+}
+
+#gameCanvas {
+    background-color: #000000;
+    /* Adicionamos max-width para tornar o canvas responsivo */
+    max-width: 100%; 
+    border: 2px solid #333;
+}
+
+/* Os botões agora são estilizados pelo Bootstrap, removemos as regras .btn */
+
+/* A tela de Game Over ainda precisa do nosso estilo de overlay */
+#gameOverScreen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
+    /* Usamos classes Flexbox do Bootstrap no HTML, mas mantemos a estilização aqui */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#gameOverScreen.hidden {
+    display: none;
+}
+
+/* O formulário é estilizado pelo Bootstrap, então não precisamos mais das regras de input. */
+
+/* O ranking usa o componente List Group, então não precisamos mais de suas regras. */
+
+footer {
+    /* A classe .text-muted do Bootstrap já cuida disso, mas podemos adicionar mais se quisermos */
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
